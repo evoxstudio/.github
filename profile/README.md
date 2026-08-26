@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://github.com/evoxstudio">
+  <a href="https://github.com/evox-studio">
     <img width="1500" src="./assets/banner.png" alt="Evox Studio Logo">
   </a>
 </div>
@@ -8,8 +8,8 @@
 
 <p align="center">
   <a href="https://evoxstudio.ru">Website</a> •
-  <a href="https://github.com/evoxstudio">GitHub</a> •
-  <a href="https://gitlab.com/evoxstudio">GitLab</a>
+  <a href="https://github.com/evox-studio">GitHub</a> •
+  <a href="https://gitlab.com/evox-studio">GitLab</a>
 </p>
 
 <p align="center">
